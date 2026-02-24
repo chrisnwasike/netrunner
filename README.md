@@ -12,7 +12,7 @@ PHP 8.2 · MySQL 8 · Apache 2.4 · Vanilla JS · Bootstrap 5
 
 ## Status
 
-Pre-alpha. Not yet playable. Sign up for beta access at **[your-domain.com]**.
+Pre-alpha. Not yet playable. Sign up for beta access at **[netrunner-alpha.com](https://chrisnwasike.github.io/netrunner/)**.
 
 ## Docs
 
